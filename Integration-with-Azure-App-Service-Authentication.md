@@ -1,4 +1,4 @@
-To use Azure App Service Authentication, please replace `AppContext.tsx` file. And we have to change UI implementation and Signout features that will be implemented soon.
+To use Azure App Service Authentication, please replace `AppContext.tsx` file as below. And we have to change UI implementation and Signout features that will be implemented soon.
 
 ```javascript
 // Copyright (c) Microsoft Corporation.
