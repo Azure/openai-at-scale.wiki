@@ -1,7 +1,8 @@
 Azure サブスクリプションにおける要件は以下です。
 
-### Azure OpenAI Service 利用申請
-Azure OpenAI Service を利用するためには、事前に利用申請を行い、Microsoft より承諾を得る必要があります。
+### Azure OpenAI Service
+- [ ] Azure OpenAI Service の利用申請
+   - Azure OpenAI Service を利用するためには、事前に利用申請を行い、Microsoft より承諾を得る必要があります。
 > 申請フォーム : [Request Access to Azure OpenAI Service](https://aka.ms/oai/access)
 
 ### ユーザロール
